@@ -1,0 +1,11 @@
+{
+  "target": "player",
+  "mode": "single",
+  "prompt": "",
+  "role": "",
+  "input": "/workspace/artifacts/imagine_images/48a2d0b9-4e2d-4e0c-bfa7-e6cb844112b0.jpg",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "single_size": 256
+}

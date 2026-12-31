@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #070814;
+  --color-fg: #f4f1ea;
+  --color-muted: #a3abbd;
+  --color-cyan: #7ee7ff;
+  --color-crimson: #ff4d6a;
+  --color-panel: rgba(16, 18, 32, 0.72);
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-moss: #8dcb7a;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    background:
+      radial-gradient(900px 480px at 80% -10%, rgba(90, 140, 255, 0.22), transparent 60%),
+      radial-gradient(700px 420px at 0% 100%, rgba(255, 80, 110, 0.14), transparent 55%),
+      #070814;
+    color: var(--color-fg);
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+}
+
+@keyframes tl-pulse {
+  50% {
+    filter: brightness(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tl-pulse {
+    animation: tl-pulse 1.8s ease-in-out infinite;
+  }
+}
+
+.image-pixel {
+  image-rendering: auto;
+}
